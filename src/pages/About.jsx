@@ -17,6 +17,7 @@ import {
   FaJs,
   FaBootstrap,
   FaPhp,
+  
 } from "react-icons/fa";
 import MyExpertise from "../components/About/MyExpertise";
 
@@ -33,10 +34,12 @@ const skillGroups = [
     title: "WordPress Development",
     skills: [
       "Elementor",
+      "Elementor Pro",
       "ACF",
       "WooCommerce",
       "Custom Themes",
       "Plugin Customization",
+      "Theme Development",
     ],
   },
   {
@@ -48,6 +51,9 @@ const skillGroups = [
       "Swiper.js",
       "PHP",
       "MySQL",
+      "ChatGPT",
+      "Claude.ai",
+      "Canva",
     ],
   },
 ];
@@ -63,6 +69,9 @@ const technologies = [
   { name: "JavaScript", icon: <FaJs /> },
   { name: "Bootstrap", icon: <FaBootstrap /> },
   { name: "PHP", icon: <FaPhp /> },
+  
+  
+
 ];
 
 const About = () => {
@@ -124,78 +133,75 @@ const About = () => {
           </div>
 
           {/* CREATIVE PROFILE CARD */}
-          <div className="relative mx-auto w-full max-w-[430px]">
+          
+<div className="relative mx-auto w-full max-w-[430px]">
 
-            <div className="absolute -right-5 -top-5 h-40 w-40 rounded-full bg-[#ff6849]/10 blur-[80px]" />
+  {/* Background Glow */}
+  <div className="absolute -right-5 -top-5 h-40 w-40 rounded-full bg-[#ff6849]/10 blur-[80px]" />
 
-            <div className="relative overflow-hidden rounded-[32px] border border-white/10 bg-[#111113] p-7 sm:p-9">
+  {/* Profile Card */}
+  <div className="relative overflow-hidden rounded-[32px] border border-white/10 bg-[#111113] p-7 sm:p-9">
 
-              <div className="flex items-center justify-between">
-                <span className="text-[10px] uppercase tracking-[2px] text-white/40">
-                  Developer Profile
-                </span>
+    {/* Header */}
+    <div className="flex items-center justify-between">
+      <span className="text-[10px] uppercase tracking-[2px] text-white/40">
+        Developer Profile
+      </span>
 
-                <span className="h-2 w-2 rounded-full bg-green-400" />
-              </div>
+      <span className="h-2 w-2 rounded-full bg-green-400" />
+    </div>
 
-              <div className="my-12 flex h-44 items-center justify-center rounded-2xl border border-white/5 bg-gradient-to-br from-[#29201f] to-[#111113]">
-                <div className="font-bricolage text-8xl font-bold text-[#e9a995]">
-                  A<span className="text-[#ff6849]">.</span>
-                </div>
-              </div>
+    {/* Profile Image */}
+    <div className="my-12 h-80 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#29201f] to-[#111113]">
 
-              <h3 className="font-bricolage text-3xl font-semibold">
-                Aman Kumar
-              </h3>
+      <img
+        src="/images/home/Am.png"
+        alt="Aman Kumar - Web Developer"
+        className="h-full w-full object-cover object-center"
+      />
 
-              <p className="mt-2 text-sm text-[#e9a995]">
-                WordPress & Frontend Developer
-              </p>
+    </div>
 
-              <div className="mt-8 border-t border-white/10 pt-6">
-                <div className="flex items-center justify-between">
-                  <span className="text-xs text-white/40">
-                    Based in
-                  </span>
+    {/* Profile Details */}
+    <h3 className="font-bricolage text-3xl font-semibold">
+      Aman Kumar
+    </h3>
 
-                  <span className="text-xs text-white/80">
-                    India
-                  </span>
-                </div>
+    <p className="mt-2 text-sm text-[#e9a995]">
+      WordPress & Reactjs Developer
+    </p>
 
-                <div className="mt-4 flex items-center justify-between">
-                  <span className="text-xs text-white/40">
-                    Focus
-                  </span>
+    {/* Profile Information */}
+    <div className="mt-8 border-t border-white/10 pt-6">
 
-                  <span className="text-xs text-white/80">
-                    Web Development
-                  </span>
-                </div>
-              </div>
+      <div className="flex items-center justify-between">
+        <span className="text-xs text-white/40">
+          Based in
+        </span>
 
-            </div>
+        <span className="text-xs text-white/80">
+          India
+        </span>
+      </div>
 
-            <div className="absolute -bottom-5 -left-5 rounded-2xl border border-white/10 bg-[#19191c] px-5 py-4 shadow-xl">
-              <div className="flex items-center gap-3">
-                <HiOutlineCodeBracket
-                  className="text-[#ff6849]"
-                  size={25}
-                />
+      <div className="mt-4 flex items-center justify-between">
+        <span className="text-xs text-white/40">
+          Focus
+        </span>
 
-                <div>
-                  <p className="text-xs font-semibold">
-                    Clean Code
-                  </p>
+        <span className="text-xs text-white/80">
+          Web Development
+        </span>
+      </div>
 
-                  <p className="mt-1 text-[10px] text-white/40">
-                    Creative Solutions
-                  </p>
-                </div>
-              </div>
-            </div>
+    </div>
 
-          </div>
+  </div>
+
+  
+
+</div>
+
         </section>
 
         {/* ABOUT INTRODUCTION */}

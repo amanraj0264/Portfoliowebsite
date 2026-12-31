@@ -23,7 +23,7 @@ const Home = () => {
       desc: "I build and customize WordPress websites using Elementor, Elementor Pro, custom themes, ACF, and WooCommerce."
     },
     {
-      title: "Front-End Development",
+      title: "Web Development",
       desc: "I use HTML, CSS, JavaScript, Tailwind CSS, Bootstrap, and React.js to create responsive and interactive user interfaces."
     },
     {
@@ -44,7 +44,7 @@ const Home = () => {
       tools: ["WordPress", "Shopify", "Wix", "Squarespace"],
     },
     {
-      category: "FRONT-END DEVELOPMENT",
+      category: "Web DEVELOPMENT",
       tools: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS", "Bootstrap"],
     },
     {
@@ -119,7 +119,7 @@ const Home = () => {
             {/* Description */}
             <p className="mt-8 max-w-[490px] font-dm text-[15px] leading-[1.75] text-white/65 sm:text-base">
 
-              I'm a creative Front-End Developer passionate about building
+              I'm a creative Web Developer passionate about building
               modern websites and meaningful digital experiences. I combine
               thoughtful design, clean code, and modern technologies to turn
               ideas into beautiful, responsive, and engaging websites.
@@ -182,7 +182,7 @@ const Home = () => {
 
               <div className="font-dm">
                 <p className="text-sm font-bold">
-                  Front-End Developer
+                  Web Developer
                 </p>
                 <p className="text-xs leading-5 text-white/60">
                   Creative design & development
@@ -205,7 +205,7 @@ const Home = () => {
 
                 {/* Profile Image */}
                 <img
-                  src="/images/home/Aman_Kumar.png"
+                  src="/images/home/Aman.png"
                   alt="Creative studio portrait"
                   className="h-full w-full object-cover object-center transition-transform duration-1000 ease-out group-hover:scale-105"
                 />
@@ -287,7 +287,7 @@ const Home = () => {
 
               {/* Profile Image */}
               <img
-                src="/images/Man.png"
+                src="/images/home/Aman.png"
                 alt="Creative studio portrait"
                 className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
               />
@@ -330,7 +330,7 @@ const Home = () => {
 
               <p className="mb-10 max-w-[480px] font-dm text-sm leading-7 text-white/55 text-[15px]">
 
-                I'm a Front-End Developer focused on creating modern,
+                I'm a Web Developer focused on creating modern,
                 responsive and user-friendly websites. I enjoy turning
                 creative ideas into clean designs and functional
                 digital experiences using modern web technologies.

@@ -21,6 +21,17 @@ const Footer = () => {
     });
   };
 
+
+  const formatDate = (date) => {
+    return date.toLocaleDateString("en-IN", {
+      weekday: "long",
+      day: "2-digit",
+      month: "long",
+      year: "numeric",
+    });
+  };
+
+
   const sitemap = [
     { name: "Home", link: "/" },
     { name: "About", link: "/about" },
@@ -176,6 +187,11 @@ const Footer = () => {
                 :{String(time.getSeconds()).padStart(2, "0")}
               </span>
             </div>
+
+            <p className="text-white/60 text-sm">
+              {formatDate(new Date())}
+            </p>
+
 
             <p className="mt-4 flex items-center gap-2 text-xs text-white/50">
               <span className="h-2 w-2 shrink-0 rounded-full bg-green-400" />
