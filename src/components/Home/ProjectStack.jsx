@@ -171,10 +171,7 @@ const ProjectStack = () => {
 
                 </div>
 
-                {/* Animated Arrow */}
-                <div className="absolute bottom-6 right-6 z-20 flex h-12 w-12 items-center justify-center rounded-full border border-white/30 bg-white/10 text-xl backdrop-blur-md transition-all duration-300 group-hover:rotate-45 group-hover:border-orange-500 group-hover:bg-orange-500 md:bottom-10 md:right-8">
-                  ↗
-                </div>
+                
 
               </div>
 
