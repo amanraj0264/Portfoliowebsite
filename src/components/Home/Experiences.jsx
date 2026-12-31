@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import { HiPlus, HiArrowUpRight } from "react-icons/hi2";
+import { HiPlus } from "react-icons/hi2";
 
 const experiences = [
   {
@@ -36,6 +36,24 @@ const experiences = [
       "Implemented responsive UI using Tailwind CSS for mobile and desktop compatibility.",
       "Worked closely with UI/UX designers to create a seamless user experience leading to a 25% increase in customer satisfaction."
     ]
+  },
+  {
+    id: 3,
+    role: "Freelance Web Developer",
+    company: "Independent Projects",
+    location: "Freelance",
+    duration: "Independent Projects",
+    category: "Freelance",
+    current: false,
+    responsibilities: [
+      "Worked on independent website development projects.",
+      "Designed and developed responsive website layouts using HTML, CSS and JavaScript.",
+      "Built and customized WordPress websites using Elementor.",
+      "Converted HTML templates into WordPress websites.",
+      "Worked on website customization, responsive design and UI improvements.",
+      "Used React.js and Tailwind CSS for frontend development projects.",
+      
+    ]
   }
 ];
 
@@ -48,6 +66,24 @@ const education = [
     status: "Completed",
     description:
       "Completed my undergraduate degree in Computer Science and Engineering, developing a foundation in programming, software development, databases, and computer science concepts."
+  },
+  {
+    id: 2,
+    title: "Intermediate (12th) – Science",
+    institution: "R.B.S. College, Andaur, Samastipur, Bihar",
+    duration: "2018 — 2020",
+    status: "Completed",
+    description:
+      "Board: Bihar School Examination Board (BSEB). Total Marks: 378/500. Result: First Division."
+  },
+  {
+    id: 3,
+    title: "Matriculation (10th)",
+    institution: "B.R.B. High School, Andaur, Samastipur, Bihar",
+    duration: "2018",
+    status: "Completed",
+    description:
+      "Board: Bihar School Examination Board (BSEB). Total Marks: 264/500. Result: Second Division."
   }
 ];
 
@@ -74,7 +110,7 @@ const certifications = [
     id: 3,
     title: "UI/UX Designer",
     organization: "Encryptyx",
-    date: "",
+    date: "Dec 2023",
     category: "Design",
     description:
       "Completed UI/UX Design certification from Encryptyx."
@@ -95,7 +131,6 @@ const Experience = () => {
     setExpanded(expanded === id ? null : id);
   };
 
-  // Prepare content according to selected tab
   const items =
     activeTab === "experience"
       ? experiences.map((item) => ({
@@ -111,7 +146,7 @@ const Experience = () => {
       : activeTab === "education"
       ? education.map((item) => ({
           id: item.id,
-          category: "Degree",
+          category: "Education",
           title: item.title,
           subtitle: item.institution,
           date: item.duration,
@@ -133,13 +168,12 @@ const Experience = () => {
   return (
     <section
       id="experience"
-      className="relative w-full overflow-hidden bg-[#09090b] px-5 md:py-24 py-10 text-white sm:px-8 md:px-12 lg:px-16"
+      className="relative w-full overflow-hidden bg-[#09090b] px-5 py-10 text-white sm:px-8 md:px-12 md:py-24 lg:px-16"
     >
       <div className="mx-auto max-w-[1450px]">
 
         {/* Top Label */}
         <div className="flex items-center gap-4">
-
           <span className="whitespace-nowrap text-[10px] uppercase tracking-[2px] text-[#e9a995]">
             (05) Professional Journey
           </span>
@@ -149,38 +183,28 @@ const Experience = () => {
           <span className="hidden text-[10px] uppercase tracking-[2px] text-white/40 sm:block">
             Experience, Education & Achievements
           </span>
-
         </div>
 
         {/* Main Heading */}
         <div className="mt-12 grid grid-cols-1 items-end gap-8 md:grid-cols-2">
-
           <h2 className="max-w-[650px] font-bricolage text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
-
             My professional{" "}
             <span className="font-playfair font-normal italic text-[#e9a995]">
               journey.
             </span>
-
           </h2>
 
-          <p className="max-w-[350px] text-sm leading-6 text-white/50 md:ml-auto text-[14px]">
-
+          <p className="max-w-[350px] text-[14px] leading-6 text-white/50 md:ml-auto">
             A journey of learning, developing, and growing
             through professional experience, academic
             achievements, and continuous learning.
-
           </p>
-
         </div>
 
         {/* Tabs */}
         <div className="mt-12 flex flex-wrap items-center justify-between gap-5 border-b border-white/15 pb-5">
-
           <div className="flex flex-wrap gap-2">
-
             {tabs.map((tab) => (
-
               <button
                 key={tab.id}
                 onClick={() => {
@@ -193,7 +217,6 @@ const Experience = () => {
                     : "border-white/15 text-white/55 hover:border-white/50 hover:text-white"
                 }`}
               >
-
                 {tab.label}
 
                 <span className={`text-[10px] ${
@@ -203,24 +226,18 @@ const Experience = () => {
                 }`}>
                   {tab.count}
                 </span>
-
               </button>
-
             ))}
-
           </div>
 
           <span className="text-[10px] uppercase tracking-[1px] text-white/40">
             {items.length} {activeTab}
           </span>
-
         </div>
 
         {/* Tab Content */}
         <div className="border-b border-white/15">
-
           {items.map((item) => (
-
             <div
               key={`${activeTab}-${item.id}`}
               className="border-b border-white/15 last:border-b-0"
@@ -232,7 +249,6 @@ const Experience = () => {
                 aria-expanded={expanded === item.id}
                 className="grid w-full grid-cols-1 items-center gap-4 py-7 text-left md:grid-cols-[120px_1fr_auto_32px] lg:gap-8"
               >
-
                 {/* Category */}
                 <span className="text-[11px] font-semibold uppercase tracking-[2px] text-[#e98669]">
                   {item.category}
@@ -240,7 +256,6 @@ const Experience = () => {
 
                 {/* Title & Subtitle */}
                 <div>
-
                   <h3 className="font-bricolage text-xl font-semibold leading-snug tracking-tight transition-colors hover:text-[#e9a995] sm:text-2xl">
                     {item.title}
                   </h3>
@@ -248,12 +263,10 @@ const Experience = () => {
                   <p className="mt-2 text-[14px] text-white/45">
                     {item.subtitle}
                   </p>
-
                 </div>
 
                 {/* Date & Status */}
                 <div className="flex flex-wrap items-center gap-3 md:justify-end">
-
                   {item.status && (
                     <span className={`rounded-full border px-3 py-1 text-[10px] ${
                       item.status === "Current" ||
@@ -270,7 +283,6 @@ const Experience = () => {
                       {item.date}
                     </span>
                   )}
-
                 </div>
 
                 {/* Plus Button */}
@@ -283,7 +295,6 @@ const Experience = () => {
                 >
                   <HiPlus size={17} />
                 </span>
-
               </button>
 
               {/* Expandable Description */}
@@ -294,13 +305,10 @@ const Experience = () => {
                     : "grid-rows-[0fr] opacity-0"
                 }`}
               >
-
                 <div className="overflow-hidden">
-
                   <div className="pb-8 pl-0 md:pl-[152px]">
 
                     <div className="mb-5 flex items-center gap-3">
-
                       <span className="h-px w-8 bg-[#e9a995]" />
 
                       <span className="text-[10px] uppercase tracking-[2px] text-white/40">
@@ -310,51 +318,33 @@ const Experience = () => {
                           ? "Academic Details"
                           : "Certification Details"}
                       </span>
-
                     </div>
 
                     {Array.isArray(item.description) ? (
-
                       <ul className="max-w-[850px] space-y-3">
-
                         {item.description.map((point, index) => (
-
                           <li
                             key={index}
                             className="flex gap-3 text-[16px] leading-6 text-white/55"
                           >
-
                             <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#e9a995]" />
-
                             {point}
-
                           </li>
-
                         ))}
-
                       </ul>
-
                     ) : (
-
                       <p className="max-w-[650px] text-sm leading-7 text-white/50">
                         {item.description}
                       </p>
-
                     )}
 
                   </div>
-
                 </div>
-
               </div>
 
             </div>
-
           ))}
-
         </div>
-
-        
 
       </div>
     </section>

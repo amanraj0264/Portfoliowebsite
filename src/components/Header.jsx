@@ -1,10 +1,12 @@
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 import {
   FaInstagram,
   FaLinkedinIn,
   FaGlobe,
+  FaGithub,
+  FaFacebook,
 } from "react-icons/fa";
 
 import {
@@ -16,6 +18,23 @@ import {
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null);
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  // Detect scroll
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 50);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    // Check initial scroll position
+    handleScroll();
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
 
   // Current page URL
   const currentPath = window.location.pathname;
@@ -38,9 +57,6 @@ const Header = () => {
     // },
 
     { name: "Projects", link: "/projects" },
-
-    
-
     { name: "Contact", link: "/contact" },
   ];
 
@@ -58,13 +74,17 @@ const Header = () => {
   };
 
   return (
-    <header className="absolute top-0 left-0 z-50 w-full px-6 py-5 md:px-12">
-
+    <header
+      className={`fixed top-0 left-0 z-[9999] w-full px-6 py-5 md:px-12 transition-all duration-300 ${
+        isScrolled
+          ? "bg-[#0b0809]/95 backdrop-blur-xl border-b border-white/10 shadow-lg"
+          : "bg-transparent"
+      }`}
+    >
       <div className="flex items-center justify-between">
 
         {/* Logo */}
         <a href="/" className="flex items-center gap-2 text-white">
-
           <span className="text-4xl font-bold text-orange-500">
             A
           </span>
@@ -72,14 +92,12 @@ const Header = () => {
           <span className="text-2xl font-bold tracking-tight">
             Aman
           </span>
-
         </a>
 
         {/* Desktop Navigation */}
         <nav className="hidden lg:flex items-center gap-4 rounded-full border border-white/20 bg-white/10 p-1 backdrop-blur-xl">
 
           {navLinks.map((item) => {
-
             const isActive = isActiveLink(item);
             const isHovered = activeDropdown === item.name;
             const highlighted = isActive || isHovered;
@@ -125,11 +143,9 @@ const Header = () => {
                         : "invisible translate-y-2 opacity-0"
                     }`}
                   >
-
                     <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#1b0b0d]/95 p-2 shadow-2xl backdrop-blur-xl">
 
                       {item.submenu.map((subItem) => {
-
                         const subActive =
                           currentPath === subItem.link;
 
@@ -149,7 +165,6 @@ const Header = () => {
                       })}
 
                     </div>
-
                   </div>
                 )}
 
@@ -164,7 +179,8 @@ const Header = () => {
 
           {/* Instagram */}
           <a
-            href="#instagram"
+            href="https://www.instagram.com/mr__aman0264/"
+            target="_blank"
             aria-label="Instagram"
             className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition duration-300 hover:scale-110 hover:bg-white/10"
           >
@@ -173,16 +189,18 @@ const Header = () => {
 
           {/* Website */}
           <a
-            href="#website"
+            href="https://www.facebook.com/aman.kumar.91877"
+            target="_blank"
             aria-label="Website"
             className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition duration-300 hover:scale-110 hover:bg-white/10"
           >
-            <FaGlobe size={17} />
+            <FaFacebook size={17} />
           </a>
 
           {/* LinkedIn */}
           <a
-            href="#linkedin"
+            href="https://www.linkedin.com/in/aman-kumar-393a4a227/"
+            target="_blank"
             aria-label="LinkedIn"
             className="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition duration-300 hover:scale-110 hover:bg-white/10"
           >
@@ -230,7 +248,6 @@ const Header = () => {
         <nav className="mt-5 flex flex-col gap-2 rounded-2xl border border-white/20 bg-[#1b0b0d]/95 p-5 shadow-xl backdrop-blur-xl lg:hidden">
 
           {navLinks.map((item) => {
-
             const isActive = isActiveLink(item);
             const isExpanded = activeDropdown === item.name;
 
@@ -287,7 +304,6 @@ const Header = () => {
                       <div className="ml-4 mt-2 flex flex-col border-l border-white/20 pl-3">
 
                         {item.submenu.map((subItem) => {
-
                           const subActive =
                             currentPath === subItem.link;
 

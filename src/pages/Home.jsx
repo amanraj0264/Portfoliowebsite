@@ -11,7 +11,7 @@ import {
 import ProjectStack from "../components/Home/ProjectStack";
 import MoreProjects from "../components/Home/MoreProjects";
 import Skills from "../components/Home/Skills";
-import OpenRoles from "../components/Home/Experiences";
+import Experiences from "../components/Home/Experiences";
 
 const Home = () => {
   const [active, setActive] = useState(0);
@@ -205,7 +205,7 @@ const Home = () => {
 
                 {/* Profile Image */}
                 <img
-                  src="/images/Man.png"
+                  src="/images/home/Aman_Kumar.png"
                   alt="Creative studio portrait"
                   className="h-full w-full object-cover object-center transition-transform duration-1000 ease-out group-hover:scale-105"
                 />
@@ -554,7 +554,7 @@ const Home = () => {
       </section>
       {/* Next Section  End*/}
 
-      <OpenRoles />
+      <Experiences />
 
 
 
