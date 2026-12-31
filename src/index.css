@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-bricolage: "Bricolage Grotesque", sans-serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-dm: "DM Sans", sans-serif;
+}
+
+/* Default font */
+body {
+  font-family: var(--font-bricolage);
+}
+
+/* All paragraph tags */
+p {
+  font-family: var(--font-dm);
+}
+
+
+/* Preloader */
+
+.uiverse-loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0.25em 0;
+}
+
+.uiverse-loader__defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.uiverse-loader__icon {
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.uiverse-loader__space {
+  width: 0.5em;
+}
+
+.uiverse-loader__dash {
+  animation:
+    uiverseDashArray 2s ease-in-out infinite,
+    uiverseDashOffset 2s linear infinite;
+}
+
+.uiverse-loader__spin {
+  animation:
+    uiverseSpinDashArray 2s ease-in-out infinite,
+    uiverseSpin 8s ease-in-out infinite,
+    uiverseDashOffset 2s linear infinite;
+
+  transform-origin: center;
+}
+
+/* Dash Animation */
+@keyframes uiverseDashArray {
+  0% {
+    stroke-dasharray: 0 1 359 0;
+  }
+
+  50% {
+    stroke-dasharray: 0 359 1 0;
+  }
+
+  100% {
+    stroke-dasharray: 359 1 0 0;
+  }
+}
+
+/* Circular Animation */
+@keyframes uiverseSpinDashArray {
+  0% {
+    stroke-dasharray: 270 90;
+  }
+
+  50% {
+    stroke-dasharray: 0 360;
+  }
+
+  100% {
+    stroke-dasharray: 270 90;
+  }
+}
+
+/* Dash Offset */
+@keyframes uiverseDashOffset {
+  0% {
+    stroke-dashoffset: 365;
+  }
+
+  100% {
+    stroke-dashoffset: 5;
+  }
+}
+
+/* Spin Animation */
+@keyframes uiverseSpin {
+  0% {
+    rotate: 0deg;
+  }
+
+  12.5%,
+  25% {
+    rotate: 270deg;
+  }
+
+  37.5%,
+  50% {
+    rotate: 540deg;
+  }
+
+  62.5%,
+  75% {
+    rotate: 810deg;
+  }
+
+  87.5%,
+  100% {
+    rotate: 1080deg;
+  }
+}
+
+/* Preloader Text Animation */
+.preloader h1 {
+  animation: amanFade 1s ease-in-out;
+}
+
+@keyframes amanFade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
