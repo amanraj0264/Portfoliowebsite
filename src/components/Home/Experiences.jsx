@@ -133,20 +133,20 @@ const Experience = () => {
   return (
     <section
       id="experience"
-      className="relative w-full overflow-hidden bg-[#09090b] px-5 py-24 text-white sm:px-8 md:px-12 lg:px-16"
+      className="relative w-full overflow-hidden bg-[#09090b] px-5 md:py-24 py-10 text-white sm:px-8 md:px-12 lg:px-16"
     >
       <div className="mx-auto max-w-[1450px]">
 
         {/* Top Label */}
         <div className="flex items-center gap-4">
 
-          <span className="whitespace-nowrap text-[9px] uppercase tracking-[2px] text-[#e9a995]">
+          <span className="whitespace-nowrap text-[10px] uppercase tracking-[2px] text-[#e9a995]">
             (05) Professional Journey
           </span>
 
           <div className="h-px flex-1 bg-white/15" />
 
-          <span className="hidden text-[9px] uppercase tracking-[2px] text-white/40 sm:block">
+          <span className="hidden text-[10px] uppercase tracking-[2px] text-white/40 sm:block">
             Experience, Education & Achievements
           </span>
 
@@ -164,7 +164,7 @@ const Experience = () => {
 
           </h2>
 
-          <p className="max-w-[350px] text-sm leading-6 text-white/50 md:ml-auto">
+          <p className="max-w-[350px] text-sm leading-6 text-white/50 md:ml-auto text-[14px]">
 
             A journey of learning, developing, and growing
             through professional experience, academic
@@ -187,7 +187,7 @@ const Experience = () => {
                   setActiveTab(tab.id);
                   setExpanded(null);
                 }}
-                className={`flex items-center gap-2 rounded-full border px-5 py-2.5 text-xs font-medium transition-all duration-300 ${
+                className={`flex items-center gap-2 rounded-full border px-5 py-2.5 text-[14px] font-medium transition-all duration-300 ${
                   activeTab === tab.id
                     ? "border-white bg-white text-black"
                     : "border-white/15 text-white/55 hover:border-white/50 hover:text-white"
@@ -234,7 +234,7 @@ const Experience = () => {
               >
 
                 {/* Category */}
-                <span className="text-[9px] font-semibold uppercase tracking-[2px] text-[#e98669]">
+                <span className="text-[11px] font-semibold uppercase tracking-[2px] text-[#e98669]">
                   {item.category}
                 </span>
 
@@ -245,7 +245,7 @@ const Experience = () => {
                     {item.title}
                   </h3>
 
-                  <p className="mt-2 text-sm text-white/45">
+                  <p className="mt-2 text-[14px] text-white/45">
                     {item.subtitle}
                   </p>
 
@@ -255,7 +255,7 @@ const Experience = () => {
                 <div className="flex flex-wrap items-center gap-3 md:justify-end">
 
                   {item.status && (
-                    <span className={`rounded-full border px-3 py-1 text-[9px] ${
+                    <span className={`rounded-full border px-3 py-1 text-[10px] ${
                       item.status === "Current" ||
                       item.status === "Pursuing"
                         ? "border-emerald-500/40 text-emerald-400"
@@ -266,7 +266,7 @@ const Experience = () => {
                   )}
 
                   {item.date && (
-                    <span className="text-xs text-white/60">
+                    <span className="text-[14px] text-white/60">
                       {item.date}
                     </span>
                   )}
@@ -321,7 +321,7 @@ const Experience = () => {
 
                           <li
                             key={index}
-                            className="flex gap-3 text-sm leading-6 text-white/55"
+                            className="flex gap-3 text-[16px] leading-6 text-white/55"
                           >
 
                             <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#e9a995]" />

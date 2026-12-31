@@ -118,7 +118,7 @@ const Skills = () => {
                 </span>
               </h2>
 
-              <p className="mt-8 max-w-[390px] text-[13px] leading-[1.9] text-white/60 sm:text-[14px]">
+              <p className="mt-8 max-w-[390px] text-[16px] leading-[1.9] text-white/60 sm:text-[16px]">
                 I specialize in WordPress development, front-end
                 technologies, CMS platforms, and website management
                 to build modern, responsive, and high-performing websites.
@@ -148,7 +148,7 @@ const Skills = () => {
                       {stat.number}
                     </h3>
 
-                    <p className="mt-1 max-w-[110px] text-[11px] leading-[1.6] text-white/50 sm:text-[12px]">
+                    <p className="mt-1 max-w-[120px] text-[11px] leading-[1.6] text-white/50 sm:text-[14px]">
                       {stat.label}
                     </p>
                   </div>
@@ -176,7 +176,7 @@ const Skills = () => {
                   </div>
 
                   {/* Category Title */}
-                  <h3 className="min-w-0 text-[11px] leading-[1.5] text-white/90 sm:text-[13px] lg:text-[14px]">
+                  <h3 className="min-w-0 text-[11px] leading-[1.5] text-white/90 sm:text-[13px] lg:text-[16px]">
                     {group.title}
                   </h3>
 

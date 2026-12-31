@@ -78,7 +78,7 @@ const Home = () => {
 
 
         {/* Hero Content */}
-        <section className="relative z-10 mx-auto grid min-h-screen max-w-[1400px] grid-cols-1 items-center px-6 pb-12 pt-28 md:px-12 lg:grid-cols-[45%_55%] lg:pt-20">
+        <section className="relative z-10 mx-auto grid min-h-screen max-w-[1450px] grid-cols-1 items-center px-6 pb-12 pt-28 md:px-0 lg:grid-cols-[50%_50%] lg:pt-20">
 
           {/* LEFT CONTENT */}
           <div className="relative z-30 max-w-[580px]">
@@ -127,7 +127,7 @@ const Home = () => {
             </p>
 
             {/* Buttons */}
-            <div className="mt-7 flex flex-wrap items-center gap-4">
+            <div className="mt-7 flex flex-wrap items-center md:gap-4 gap-2">
 
               <a
                 href="/projects"
@@ -142,17 +142,17 @@ const Home = () => {
 
               </a>
 
-              
-<a
-  href="/contact"
-  className="group inline-flex items-center gap-3 rounded-full border border-[#e9a58f]/40 bg-transparent py-1.5 pl-6 pr-1.5 font-dm text-sm font-bold text-white transition-all duration-300 hover:bg-[#e9a58f] hover:text-[#090909]"
->
-  <span>Contact Us</span>
 
-  <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#e9a58f] text-[#090909] transition-all duration-300 group-hover:bg-[#090909] group-hover:text-[#e9a58f]">
-    <HiArrowRight size={20} />
-  </span>
-</a>
+              <a
+                href="/contact"
+                className="group inline-flex items-center gap-3 rounded-full border border-[#e9a58f]/40 bg-transparent py-1.5 pl-6 pr-1.5 font-dm text-sm font-bold text-white transition-all duration-300 hover:bg-[#e9a58f] hover:text-[#090909]"
+              >
+                <span>Contact Us</span>
+
+                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#e9a58f] text-[#090909] transition-all duration-300 group-hover:bg-[#090909] group-hover:text-[#e9a58f]">
+                  <HiArrowRight size={20} />
+                </span>
+              </a>
 
 
             </div>
@@ -195,7 +195,7 @@ const Home = () => {
 
           {/* RIGHT IMAGE */}
 
-          <div className="relative mt-12 flex min-h-[550px] items-center justify-center lg:mt-0 lg:min-h-[700px]">
+          <div className="relative mt-8 flex min-h-[400px] items-center justify-center md:min-h-[450px] lg:mt-0 lg:min-h-[700px]">
 
             {/* Outer Circle */}
             <div className="absolute left-1/2 top-1/2 h-[360px] w-[360px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/20 sm:h-[470px] sm:w-[470px] lg:h-[570px] lg:w-[570px]">
@@ -239,7 +239,7 @@ const Home = () => {
 
       {/* ================= ABOUT SECTION START ================= */}
 
-      <section className="relative w-full overflow-hidden bg-[#0b0b0d] px-5 py-24 text-white md:px-12 lg:px-16">
+      <section className="relative w-full overflow-hidden bg-[#0b0b0d] px-5 md:py-24 py-10 text-white md:px-12 lg:px-16">
 
         <div className="mx-auto max-w-[1450px]">
 
@@ -447,7 +447,7 @@ const Home = () => {
 
       {/* ================= Selected Work Start ================= */}
 
-      <section className="relative overflow-hidden bg-[#0c0b0d] px-6 py-16 text-[#f5f0eb] md:px-12 lg:px-14 lg:py-10">
+      <section className="relative overflow-hidden bg-[#0c0b0d] px-6 py-16 text-[#f5f0eb] md:px-1 lg:px-14 lg:py-10">
 
         {/* Background Glow */}
         <div className="pointer-events-none absolute left-1/3 top-0 h-[400px] w-[400px] rounded-full bg-red-950/20 blur-[150px]" />
@@ -512,7 +512,9 @@ const Home = () => {
 
         </div>
 
+
       </section>
+
       <ProjectStack />
       <MoreProjects />
 
@@ -529,7 +531,7 @@ const Home = () => {
       {/* ================= Skills End  ================= */}
 
       {/* Next Section  Start*/}
-      <section className="relative z-10 flex min-h-[600px] flex-col items-center justify-center bg-[#f3eee9] px-5 py-24 text-center text-black">
+      <section className="relative z-10 flex min-h-[400px] flex-col items-center justify-center bg-[#f3eee9] px-5 py-14 text-center text-black md:min-h-[500px] md:py-20 lg:min-h-[600px] lg:py-24">
 
         <p className="mb-5 text-xs font-bold uppercase tracking-[3px] text-orange-600">
           What's Next?
@@ -552,12 +554,12 @@ const Home = () => {
       </section>
       {/* Next Section  End*/}
 
-<OpenRoles/>
+      <OpenRoles />
 
-      
+
 
       {/* Parallel section Start */}
-      <section className="relative isolate flex min-h-[380px] items-center justify-center overflow-hidden border-b border-white/15 bg-[#0b0809] px-5 py-20 sm:min-h-[400px] sm:px-8">
+      <section className="relative isolate flex min-h-[250px] items-center justify-center overflow-hidden border-b border-white/15 bg-[#0b0809] px-5 py-16 sm:min-h-[400px] sm:px-8">
 
         {/* Background Glow */}
         <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[350px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-red-800/25 blur-[130px]" />
